@@ -625,11 +625,14 @@ def decrypt():
 
 
 if __name__ == '__main__':
+    import os
+    port = int(os.environ.get('PORT', 5000))
+    
     print("\n" + "="*60)
     print("🔐 Core Encryptor - Web Encryption Tool")
     print("="*60)
     print("\n✨ Server starting...")
-    print("📱 Open your browser and visit: http://127.0.0.1:5000")
+    print(f"📱 Running on port: {port}")
     print("\n💡 Features:")
     print("   • 4 Beautiful themes (Dark, Light, Ocean, Forest)")
     print("   • Secure Fernet encryption")
@@ -638,4 +641,6 @@ if __name__ == '__main__':
     print("\n⚠️  Press Ctrl+C to stop the server\n")
     print("="*60 + "\n")
     
-    app.run(debug=True, host='127.0.0.1', port=5000)
+    # Run with gunicorn in production, Flask dev server locally
+    debug_mode = os.environ.get('FLASK_ENV') != 'production'
+    app.run(debug=debug_mode, host='0.0.0.0', port=port)
