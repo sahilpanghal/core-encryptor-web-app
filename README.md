@@ -19,7 +19,7 @@ A beautiful, web-based encryption tool with multi-theme support built using Pyth
 
 ## 🚀 Live Demo
 
-Visit the live app: [Core Encryptor](https://your-app-url.onrender.com)
+Visit the live app: [Core Encryptor]([https://your-app-url.onrender.com](https://core-encryptor.onrender.com))
 
 ## 📸 Screenshots
 
